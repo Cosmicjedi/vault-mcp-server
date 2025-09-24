@@ -251,4 +251,4 @@ Contributions are welcome! Please feel free to submit issues and pull requests.
 
 ## 👤 Author
 
-Created for the MCP community to enable secure Vault integration with Claude Desktop.
+Created for the MCP community to enable secure Vault integration by Cosmicjedi.
